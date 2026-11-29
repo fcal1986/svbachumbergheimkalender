@@ -1,77 +1,6 @@
 {
-  "updated": "2026-11-28T23:39:31.312Z",
+  "updated": "2026-11-29T07:21:16.358Z",
   "games": [
-    {
-      "d": "2026-11-07",
-      "t": "10:00",
-      "team": "F-Junioren",
-      "squad": 1,
-      "ownName": "SV Bachum/Bergheim I",
-      "gameNo": "211754020",
-      "opponent": "JSG Rumbeck/GW Arnsb/Giersk./Arnsb. 09 I",
-      "competition": "Kinderfußball",
-      "score": null,
-      "link": "https://www.fussball.de/spiel/sv-bachum-bergheim-1-1-jsg-tus-rumbeck-djk-gw-arnsberg-fc-bw-gierskaempen-sv-arnsberg-09/-/spiel/031J6SGO2O000000VS5489BUVVKNMR0J",
-      "matchday": 5,
-      "staffelId": "211754",
-      "staffelName": "Herbstrunde Gruppe 2",
-      "staffelUrl": "https://www.fussball.de/spieltag/herbstrunde-gruppe-2-kreis-arnsberg-f-junioren-kinderfussball-f-junioren-saison2627-westfalen/-/spieldatum/2026-11-07/staffel/031J6AKFDO000003VS5489BUVVKNMR0J-G",
-      "venue": "Kunstrasenplatz, Höllenbergkampfbahn Bachum/Bergheim, Neheimer Str., 59757 Arnsberg",
-      "infoAt": "2026-11-06T21:29:05.722Z"
-    },
-    {
-      "d": "2026-11-07",
-      "t": "11:30",
-      "team": "D-Junioren",
-      "squad": 1,
-      "ownName": "SV Bachum-Bergh. I",
-      "gameNo": "211396013",
-      "opponent": "SV Hüsten 09 I",
-      "competition": "Kreisliga A",
-      "score": null,
-      "link": "https://www.fussball.de/spiel/sv-bachum-bergheim-sv-huesten-09-1/-/spiel/031OEC8P7O000000VS5489BUVT2M8LCU",
-      "matchday": 5,
-      "staffelId": "211396",
-      "staffelName": "KL A Meisterrunde",
-      "staffelUrl": "https://www.fussball.de/spieltag/kl-a-meisterrunde-kreis-arnsberg-d-junioren-kreisliga-a-d-junioren-saison2627-westfalen/-/spieldatum/2026-11-07/staffel/031OE6QQEC000004VS5489BUVT2M8LCU-G",
-      "venue": "Kunstrasenplatz, Höllenbergkampfbahn Bachum/Bergheim, Neheimer Str., 59757 Arnsberg",
-      "infoAt": "2026-11-06T21:29:06.467Z"
-    },
-    {
-      "d": "2026-11-07",
-      "t": "13:45",
-      "team": "E-Junioren",
-      "squad": 3,
-      "ownName": "SV Bachum/Bergheim III",
-      "gameNo": "210869018",
-      "opponent": "JSG Rumbeck/GW Arnsb/Arnsb 09/Giersk. IV",
-      "competition": "Kreisliga C",
-      "score": null,
-      "link": "https://www.fussball.de/spiel/sv-bachum-bergheim-3-4-jsg-tus-rumbeck-djk-gw-arnsberg-sv-arnsberg-09-fc-bw-gierskaempen-4/-/spiel/031J8T2K8K000000VS5489BUVVKNMR0J",
-      "matchday": 5,
-      "staffelId": "210869",
-      "staffelName": "KL C Gruppe 2",
-      "staffelUrl": "https://www.fussball.de/spieltag/kl-c-gruppe-2-kreis-arnsberg-e-junioren-kreisliga-c-e-junioren-saison2627-westfalen/-/spieldatum/2026-11-07/staffel/031J88T7TK000004VS5489BUVVKNMR0J-G",
-      "venue": "Kunstrasenplatz, Höllenbergkampfbahn Bachum/Bergheim, Neheimer Str., 59757 Arnsberg",
-      "infoAt": "2026-11-06T21:29:07.333Z"
-    },
-    {
-      "d": "2026-11-07",
-      "t": "15:30",
-      "team": "B-Junioren",
-      "squad": 1,
-      "ownName": "SV Bachum/Bergheim",
-      "gameNo": "240244022",
-      "opponent": "RW Ahlen",
-      "competition": "Kreisfreundschaftsspiele",
-      "score": null,
-      "link": "https://www.fussball.de/spiel/sv-bachum-bergheim-rw-ahlen/-/spiel/032CMJKBEO000000VS5489BUVV5V31CI",
-      "staffelId": "240244",
-      "staffelName": "Freundschaftsspiele Kreis Arnsberg",
-      "staffelUrl": "https://www.fussball.de/spieltag/fs-bj-k-fs-ar-1-kreis-arnsberg-b-junioren-kreis-fs-b-junioren-saison2627-westfalen/-/spieldatum/2026-11-07/staffel/031BHB8STO000000VS5489BTVUS470OH-D",
-      "venue": "Kunstrasenplatz, Höllenbergkampfbahn Bachum/Bergheim, Neheimer Str., 59757 Arnsberg",
-      "infoAt": "2026-11-03T21:46:49.436Z"
-    },
     {
       "d": "2026-11-08",
       "t": "11:00",
@@ -1645,77 +1574,6 @@
   ],
   "awayGames": [
     {
-      "d": "2026-11-07",
-      "t": "12:00",
-      "team": "D-Junioren",
-      "squad": 2,
-      "ownName": "SV Bachum-Bergheim II",
-      "opponent": "JSG Gierskämpen/Arnsb.09/Rumb./Arnsb.GW I",
-      "competition": "Kreisliga B",
-      "score": null,
-      "link": "https://www.fussball.de/spiel/1-jsg-fc-bw-gierskaempen-sv-arnsberg-tus-rumbeck-gw-arnsberg-sv-bachum-bergheim-2/-/spiel/031OEI7Q2S000000VS5489BUVT2M8LCU",
-      "gameNo": "210420018",
-      "matchday": 5,
-      "staffelId": "210420",
-      "staffelName": "KL B Gruppe 2",
-      "staffelUrl": "https://www.fussball.de/spieltag/kl-b-gruppe-2-kreis-arnsberg-d-junioren-kreisliga-b-d-junioren-saison2627-westfalen/-/spieldatum/2026-11-07/staffel/031OEH228C000002VS5489BUVT2M8LCU-G",
-      "venue": "Kunstrasenplatz, Sportplatz Altes Feld, Altes Feld, 59821 Arnsberg",
-      "infoAt": "2026-11-06T21:29:35.557Z"
-    },
-    {
-      "d": "2026-11-07",
-      "t": "12:00",
-      "team": "C-Junioren",
-      "squad": 1,
-      "ownName": "SV Bachum-Bergheim",
-      "opponent": "FC Ense",
-      "competition": "Kreisfreundschaftsspiele",
-      "score": null,
-      "link": "https://www.fussball.de/spiel/fc-ense-sv-bachum-bergheim/-/spiel/032HSHFFFG000000VS5489BUVSGKI48U",
-      "gameNo": "240158041",
-      "staffelId": "240158",
-      "staffelName": "Freundschaftsspiele Kreis Soest",
-      "staffelUrl": "https://www.fussball.de/spieltag/fs-cj-k-fs-so-1-kreis-soest-c-junioren-kreis-fs-c-junioren-saison2627-westfalen/-/spieldatum/2026-11-07/staffel/03179V3P2C000000VS5489BUVSBBVPEU-D",
-      "venue": "Kunstrasenplatz, Husaren-Sportplatz -Kunst-, Schulweg 15, 59469 Ense",
-      "infoAt": "2026-11-05T23:37:11.699Z"
-    },
-    {
-      "d": "2026-11-07",
-      "t": "13:45",
-      "team": "E-Junioren",
-      "squad": 1,
-      "ownName": "SV Bachum/Bergheim I",
-      "opponent": "JSG Niedereimer/Bruchhausen I",
-      "competition": "Kreisliga A",
-      "score": null,
-      "link": "https://www.fussball.de/spiel/jsg-niedereimer-bruchhausen-sv-bachum-bergheim-1/-/spiel/031J8I243S000000VS5489BUVVKNMR0J",
-      "gameNo": "210883018",
-      "matchday": 5,
-      "staffelId": "210883",
-      "staffelName": "KL A Gruppe 1",
-      "staffelUrl": "https://www.fussball.de/spieltag/kl-a-gruppe-1-kreis-arnsberg-e-junioren-kreisliga-a-e-junioren-saison2627-westfalen/-/spieldatum/2026-11-07/staffel/031J722P24000004VS5489BUVVKNMR0J-G",
-      "venue": "Kunstrasenplatz, Sportplatz Zur Friederichshöhe, Himmelpfortener Weg 2a, 59823 Arnsberg",
-      "infoAt": "2026-11-06T21:29:36.300Z"
-    },
-    {
-      "d": "2026-11-07",
-      "t": "14:30",
-      "team": "C-Junioren",
-      "squad": 2,
-      "ownName": "SV Bachum-Bergh. II",
-      "opponent": "JSG Allendorf/Am. I (9er)",
-      "competition": "Kreisliga B",
-      "score": null,
-      "link": "https://www.fussball.de/spiel/sg-allendorf-amecke-sv-bachum-bergheim-2/-/spiel/031I192R3K000000VS5489BUVVKNMR0J",
-      "gameNo": "212741024",
-      "matchday": 6,
-      "staffelId": "212741",
-      "staffelName": "KL B",
-      "staffelUrl": "https://www.fussball.de/spieltag/kl-b-kreis-arnsberg-c-junioren-kreisliga-b-c-junioren-saison2627-westfalen/-/spieldatum/2026-11-07/staffel/031I0RAPK0000004VS5489BUVVKNMR0J-G",
-      "venue": "Kunstrasenplatz, Sportplatz Allendorf Im Hespel, Im Hespel 70, 59846 Sundern (Sauerland)",
-      "infoAt": "2026-11-06T21:29:37.042Z"
-    },
-    {
       "d": "2026-11-08",
       "t": "13:30",
       "team": "D-Junioren",
@@ -2361,7 +2219,7 @@
       "staffelName": "Freundschaftsspiele Kreis Lüdenscheid",
       "staffelUrl": "https://www.fussball.de/spieltag/fs-dj-k-fs-ls-1-kreis-luedenscheid-d-junioren-kreis-fs-d-junioren-saison2627-westfalen/-/spieldatum/2026-12-12/staffel/0317TAS04K000000VS5489BUVSBBVPEU-D",
       "venue": "Kunstrasenplatz, Sportplatz Winkhausen, Volmestr. 161, 58515 Lüdenscheid",
-      "infoAt": "2026-11-22T02:12:19.307Z"
+      "infoAt": "2026-11-29T07:21:15.953Z"
     },
     {
       "d": "2026-12-12",
@@ -3462,12 +3320,11 @@
         "02B9BQVPIG000000VS5489B1VU20GQ5T"
       ],
       "competitions": [
-        "Kreisfreundschaftsspiele",
         "Bezirksliga"
       ],
-      "games": 19,
-      "homeGames": 10,
-      "first": "2026-11-07",
+      "games": 18,
+      "homeGames": 9,
+      "first": "2026-11-14",
       "last": "2027-06-13",
       "teamId": "02B9BQVPIG000000VS5489B1VU20GQ5T"
     },
@@ -3475,20 +3332,18 @@
       "type": "C-Junioren",
       "squad": 1,
       "names": [
-        "SV Bachum-Bergheim",
         "SV Bachum-Bergh. I"
       ],
       "teamIds": [
         "011MIB6N6S000000VTVG0001VTR8C1K7"
       ],
       "competitions": [
-        "Kreisfreundschaftsspiele",
         "Kreisliga A",
         "Kreispokal"
       ],
-      "games": 13,
+      "games": 12,
       "homeGames": 6,
-      "first": "2026-11-07",
+      "first": "2026-11-14",
       "last": "2027-06-05",
       "teamId": "011MIB6N6S000000VTVG0001VTR8C1K7"
     },
@@ -3506,9 +3361,9 @@
         "Kreisliga B",
         "Vereinsturnier"
       ],
-      "games": 14,
+      "games": 13,
       "homeGames": 7,
-      "first": "2026-11-07",
+      "first": "2026-11-28",
       "last": "2027-06-05",
       "teamId": "031A86T3J0000000VS5489BSVU0ORN69"
     },
@@ -3516,21 +3371,21 @@
       "type": "D-Junioren",
       "squad": 1,
       "names": [
-        "SV Bachum-Bergh. I",
         "SV Bachum-Bergheim",
-        "SV Bachum-Berg. I"
+        "SV Bachum-Berg. I",
+        "SV Bachum-Bergh. I"
       ],
       "teamIds": [
         "011MI9U4VO000000VTVG0001VTR8C1K7"
       ],
       "competitions": [
-        "Kreisliga A",
         "Kreisfreundschaftsspiele",
-        "Kreispokal"
+        "Kreispokal",
+        "Kreisliga A"
       ],
-      "games": 17,
-      "homeGames": 7,
-      "first": "2026-11-07",
+      "games": 16,
+      "homeGames": 6,
+      "first": "2026-11-08",
       "last": "2027-06-05",
       "teamId": "011MI9U4VO000000VTVG0001VTR8C1K7"
     },
@@ -3548,9 +3403,9 @@
         "Kreisliga B",
         "Vereinsturnier"
       ],
-      "games": 15,
+      "games": 14,
       "homeGames": 7,
-      "first": "2026-11-07",
+      "first": "2026-11-14",
       "last": "2027-06-05",
       "teamId": "02PU7K56SO000000VS5489B2VSE05932"
     },
@@ -3568,9 +3423,9 @@
         "Kreisliga A",
         "Vereinsturnier"
       ],
-      "games": 17,
+      "games": 16,
       "homeGames": 8,
-      "first": "2026-11-07",
+      "first": "2026-11-14",
       "last": "2027-06-12",
       "teamId": "011MIBAMEC000000VTVG0001VTR8C1K7"
     },
@@ -3606,9 +3461,9 @@
       "competitions": [
         "Kreisliga C"
       ],
-      "games": 10,
-      "homeGames": 5,
-      "first": "2026-11-07",
+      "games": 9,
+      "homeGames": 4,
+      "first": "2026-11-14",
       "last": "2027-06-12",
       "teamId": "031BFRLD74000000VS5489BRVTPI24NQ"
     },
@@ -3624,9 +3479,9 @@
       "competitions": [
         "Kinderfußball"
       ],
-      "games": 3,
-      "homeGames": 2,
-      "first": "2026-11-07",
+      "games": 2,
+      "homeGames": 1,
+      "first": "2026-11-14",
       "last": "2026-11-21",
       "teamId": "011MIAKB1G000000VTVG0001VTR8C1K7"
     },
@@ -3724,6 +3579,6 @@
       "teamId": "02M8390780000000VS5489B2VUHJA7LU"
     }
   ],
-  "teamsFrom": "2026-11-07",
+  "teamsFrom": "2026-11-08",
   "strategy": "C (fussball.de HTML-Spielplan)"
 }
