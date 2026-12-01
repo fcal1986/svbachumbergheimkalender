@@ -58,7 +58,8 @@
     "vapidPublicKey": "BGmUl2OagP1nL1Mon9JO01hiTkE4V2W1jWS3Tp7y5va1vDHchA0kHE6eCvyUQj67AY6B3OnFS8iG6vJ8XgNWFsU"
   },
   "control": {
-    "reloadAt": 1796161759283
+    "reloadAt": 1796161759283,
+    "logoutAt": 1796161763177
   },
   "hallPlan": {
     "from": "2026-11-01",
